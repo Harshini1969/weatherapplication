@@ -1,0 +1,128 @@
+/* Page background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* App container */
+.weather-app {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.weather-app h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Search box */
+.search-box {
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  padding: 12px 14px;
+  width: 240px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box input:focus {
+  border-color: #4facfe;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  margin-left: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #00c6fb;
+}
+
+/* Error */
+.error {
+  color: #e63946;
+  margin-top: 10px;
+}
+
+/* Current weather card */
+.current-weather {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px auto;
+  max-width: 400px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.current-weather img {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.current-weather h3 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+/* Forecast */
+.forecast {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.forecast-day {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 8px;
+  width: 150px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.forecast-day:hover {
+  transform: translateY(-5px);
+}
+
+.forecast-day img {
+  width: 50px;
+}
+
+.forecast-day p {
+  margin: 6px 0;
+  color: #333;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .weather-app {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .search-box input {
+    width: 180px;
+  }
+}
