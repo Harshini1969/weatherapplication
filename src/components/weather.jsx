@@ -5,12 +5,12 @@ function Weather() {
   const [city, setCity] = useState("");
   const [weather, setWeather] = useState(null);
   const [error, setError] = useState("");
-  const [loading, setLoading] = useState(false); // NEW
+  const [loading, setLoading] = useState(false); 
 
   async function fetchWeather() {
     if (!city) return;
 
-    setLoading(true);        // START loading
+    setLoading(true);        
     setError("");
     setWeather(null);
 
@@ -24,12 +24,12 @@ function Weather() {
         setError(data.error.message);
       } else {
         setWeather(data);
-        setCity("");          // RESET input after success
+        setCity("");          
       }
     } catch (err) {
       setError("Failed to fetch weather data");
     } finally {
-      setLoading(false);     // STOP loading
+      setLoading(false);     
     }
   }
 
